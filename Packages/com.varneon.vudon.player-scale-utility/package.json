@@ -1,7 +1,7 @@
 {
   "name": "com.varneon.vudon.player-scale-utility",
   "displayName": "VUdon - Player Scale Utility",
-  "version": "0.1.2-beta.2",
+  "version": "0.1.2",
   "unity": "2022.3",
   "unityRelease": "22f1",
   "description": "Utility for receiving the relative scale of the player for calibrating e.g. IPD, pointers and quick menus",
