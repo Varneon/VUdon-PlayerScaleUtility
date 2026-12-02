@@ -1,9 +1,3 @@
-> # :no_entry: This package is deprecated! :no_entry:
-> ### VRChat now provides official methods and callbacks for avatar scale, use them instead:
-> [`GetAvatarEyeHeightAsMeters`](https://creators.vrchat.com/worlds/udon/players/player-avatar-scaling#getavatareyeheightasmeters)
-> [`OnAvatarChanged`](https://creators.vrchat.com/worlds/udon/avatar-events#onavatarchanged)
-> [`OnAvatarEyeHeightChanged`](https://creators.vrchat.com/worlds/udon/avatar-events#onavatareyeheightchanged)
-
 <div>
 
 # [VUdon](https://github.com/Varneon/VUdon) - Player Scale Utility [![GitHub Repo stars](https://img.shields.io/github/stars/Varneon/VUdon-PlayerScaleUtility?style=flat&label=Stars)](https://github.com/Varneon/VUdon-PlayerScaleUtility/stargazers) [![GitHub all releases](https://img.shields.io/github/downloads/Varneon/VUdon-PlayerScaleUtility/total?color=blue&label=Downloads&style=flat)](https://github.com/Varneon/VUdon-PlayerScaleUtility/releases) [![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/Varneon/VUdon-PlayerScaleUtility?color=blue&label=Release&sort=semver&style=flat)](https://github.com/Varneon/VUdon-PlayerScaleUtility/releases/latest)
@@ -37,8 +31,27 @@ namespace Varneon.VUdon.PlayerScaleUtility.Examples
 }
 ```
 
-## How to constrain transform's scale to player's scale
+## How to constrain Transform's scale to player's scale
 
 By adding [`PlayerScaleConstraint`](https://github.com/Varneon/VUdon-PlayerScaleUtility/blob/main/Packages/com.varneon.vudon.player-scale-utility/Runtime/Scripts/PlayerScaleConstraint.cs) to an object, its transform's scale will be locked to player's scale
 
 ![image](https://github.com/Varneon/VUdon-PlayerScaleUtility/assets/26690821/5a5e1b96-7fcc-48b5-a213-b77fab4c3d48)
+
+## Installation
+
+### A) Import with [VRChat Creator Companion](https://vcc.docs.vrchat.com/vpm/)
+* https://vpm.varneon.com/
+
+### B) Import from [Unitypackage](https://docs.unity3d.com/2022.3/Documentation/Manual/AssetPackagesImport.html)
+1. Download latest `com.varneon.vudon.player-scale-utility.unitypackage` from [here](https://github.com/Varneon/VUdon-PlayerScaleUtility/releases/latest)
+2. Import the downloaded .unitypackage into your Unity project
+
+<div align="center">
+
+## Developed by Varneon with :hearts:
+
+[![Twitter Follow](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=8.4K&color=1b9df0&logo=x)](https://x.com/Varneon)
+[![YouTube Channel Subscribers](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=1.4K&color=%23FF0000&logo=YouTube)](https://www.youtube.com/Varneon)
+[![GitHub followers](https://img.shields.io/github/followers/Varneon?color=%23303030&label=Varneon&logo=GitHub&style=for-the-badge)](https://github.com/Varneon)
+
+</div>
