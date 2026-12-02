@@ -31,35 +31,27 @@ namespace Varneon.VUdon.PlayerScaleUtility.Examples
 }
 ```
 
-## How to constrain transform's scale to player's scale
+## How to constrain Transform's scale to player's scale
 
 By adding [`PlayerScaleConstraint`](https://github.com/Varneon/VUdon-PlayerScaleUtility/blob/main/Packages/com.varneon.vudon.player-scale-utility/Runtime/Scripts/PlayerScaleConstraint.cs) to an object, its transform's scale will be locked to player's scale
 
 ![image](https://github.com/Varneon/VUdon-PlayerScaleUtility/assets/26690821/5a5e1b96-7fcc-48b5-a213-b77fab4c3d48)
 
-# Installation
+## Installation
 
-<details><summary>
+### A) Import with [VRChat Creator Companion](https://vcc.docs.vrchat.com/vpm/)
+* https://vpm.varneon.com/
 
-### Import with [VRChat Creator Companion](https://vcc.docs.vrchat.com/vpm/packages#user-packages)</summary>
-
-> Coming Soon™
-
-</details><details><summary>
-
-### Import from [Unitypackage](https://docs.unity3d.com/2019.4/Documentation/Manual/AssetPackagesImport.html)</summary>
-
-> 1. Download latest `com.varneon.vudon.player-scale-utility.unitypackage` from [here](https://github.com/Varneon/VUdon-PlayerScaleUtility/releases/latest)
-> 2. Import the downloaded .unitypackage into your Unity project
-
-</details>
+### B) Import from [Unitypackage](https://docs.unity3d.com/2022.3/Documentation/Manual/AssetPackagesImport.html)
+1. Download latest `com.varneon.vudon.player-scale-utility.unitypackage` from [here](https://github.com/Varneon/VUdon-PlayerScaleUtility/releases/latest)
+2. Import the downloaded .unitypackage into your Unity project
 
 <div align="center">
 
 ## Developed by Varneon with :hearts:
 
-[![Twitter Follow](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=7.9K&color=1b9df0&logo=twitter)](https://twitter.com/Varneon)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCKTxeXy7gyaxr-YA9qGWOYg?color=%23FF0000&label=Varneon&logo=YouTube&style=for-the-badge)](https://www.youtube.com/Varneon)
+[![Twitter Follow](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=8.4K&color=1b9df0&logo=x)](https://x.com/Varneon)
+[![YouTube Channel Subscribers](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=1.4K&color=%23FF0000&logo=YouTube)](https://www.youtube.com/Varneon)
 [![GitHub followers](https://img.shields.io/github/followers/Varneon?color=%23303030&label=Varneon&logo=GitHub&style=for-the-badge)](https://github.com/Varneon)
 
 </div>
